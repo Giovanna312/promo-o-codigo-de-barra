@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Se cadastre</title>
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="header-container">
+            <div class="logo">Gaming<span>store</span></div>
+            <nav>
+                <ul>
+                     <li><a href="index.html">Promoção</a></li>
+                    <li><a href="cadastro.html">Se cadastre</a></li>
+                    <li><a href="index.html#sobre">Sobre a Promoção</a></li>
+                    <li><a href="index.html#ganhos">Ganhos </a></li>
+                    <li><a href="index.html#Regras">Regras da Promoção</a></li>
+    
+                </ul>
+            </nav>
+         </div>
+    </header>
+
+    <br><section id="Cadastro" class="products">
+        <h2 class="section-title">Se cadastre</h2>
+       <p>Se cadastre para participar da promoção</p>
+       <form method="post">
+       <label>Nome</label>
+       <input type="text" id="Nome" placeholder="Seu nome aqui" required>
+       <br><label>E-mail</label>
+       <input type="email" id="email" placeholder="Seu e-mail aqui" required>
+       <br><label>Telefone</label>
+       <input type="tel" id="Telefone" placeholder="Seu telefone aqui" required>
+       <label for="cep">Digite o CEP:</label>
+        <input type="text" id="cep" name="cep" placeholder="Seu cep aqui">
+        <br>
+            <label for="logradouro">Logradouro:</label>
+            <input type="text" id="logradouro" name="logradouro" placeholder="Seu logradouro aqui">
+            <br>
+            <label for="bairro">Bairro:</label>
+            <input type="text" id="bairro" name="bairro" placeholder="Seu bairro aqui" >
+            <br>
+            <label for="localidade">Cidade:</label>
+            <input type="text" id="localidade" name="localidade" placeholder="Sua localidade aqui">
+            <br>
+            <label for="estado">Estado:</label>
+            <input type="text" id="estado" name="estado" placeholder="Seu estado aqui" >
+            <button type="submit" id="confirmarbotao" class="btn-cadastro">Confirmar</button>
+       </form>
+
+       
+     </section>
+    
+    <!-- Rodapé -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Gaming store. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Serviço</a>
+                <a href="#">Contato</a>
+            </div>
+        </div>
+    </footer>
+    <script src="cadastro.js"></script>
+    
+</body>
+</html>

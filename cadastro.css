@@ -1,0 +1,182 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===== BASE ===== */
+body {
+    background-color: #150022;
+    color: #e0d6ff;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #1c002b;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 8px rgba(128, 0, 255, 0.3);
+}
+
+.header-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo span {
+    color: #b066ff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #b066ff;
+}
+
+/* ===== SEÇÃO CADASTRO ===== */
+#Cadastro {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #b066ff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px rgba(176, 102, 255, 0.6);
+}
+
+#Cadastro p {
+    margin-bottom: 40px;
+    font-size: 1.2rem;
+}
+
+/* ===== FORM ===== */
+form {
+    display: inline-block;
+    background-color: #2e0e47;
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #4a2474;
+    box-shadow: 0 0 20px rgba(176, 102, 255, 0.3);
+    text-align: left;
+    width: 420px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #b066ff;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 2px solid #6f39b0;
+    background-color: #1c002b;
+    color: #fff;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #b066ff;
+    box-shadow: 0 0 10px #a56eff;
+}
+
+/* ===== BOTÃO ===== */
+.btn-cadastro {
+    width: 100%;
+    margin-top: 10px;
+    padding: 15px;
+    background-color: #5a2d91;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-cadastro:hover {
+    background-color: #8c4bff;
+    box-shadow: 0 0 20px #b066ff;
+    transform: scale(1.05);
+}
+
+.btn-cadastro:active {
+    transform: scale(0.97);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #1c002b;
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 80px;
+    border-top: 2px solid #4a2474;
+}
+
+.footer-links {
+    margin-top: 10px;
+}
+
+.footer-links a {
+    color: #b066ff;
+    text-decoration: none;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #d3a6ff;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    form {
+        width: 95%;
+        padding: 25px;
+    }
+}
